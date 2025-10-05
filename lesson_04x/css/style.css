@@ -1,0 +1,63 @@
+@import url("reset.css");
+@import url("fonts.css");
+.body {
+color: #273f06;
+    font-family:Oswald, serif;
+font-weight: 400;
+}
+.h1 {
+    color: #da0dbe;
+    text-align: center;
+    font-family:"Alumni Sans SC", sans-serif;
+    font-size: 32px;
+    font-weight: 900;
+}
+.a{
+    color: #408611;
+    font-family:Verdana, sans-serif;
+    text-decoration: underline wavy red;
+}
+.aa{
+    font-family:"Aref Ruqaa", serif;
+    color: #d18080;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+.b{
+    color: #2ddb4a;
+    font-family:"Dancing Script", sans-serif;
+    font-weight: 700;
+    line-height: 2;
+}
+.x{
+    color: rgb(103, 73, 172);
+    font-family:"Alumni Sans SC",cursive;
+    font-weight: 300;
+    text-decoration:overline solid blue;
+}
+.ab{
+    font-family:"FAST RACER", fantasy; 
+    color: #5f3e23;
+    text-decoration: underline solid darkmagenta;
+    letter-spacing: 10px;
+}   
+.ba{
+    color: #16bebe;
+    font-style:italic ;
+    font-weight: 300;
+    text-decoration: line-through;
+}
+.bb{
+    color: #d340c7;
+    font-family:"Dancing Script", fantasy;
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: underline dashed;
+}
+  
+.d{
+    color: rgb(51, 151, 30);
+    font-family:"Alumni Sans SC",sans-serif;
+    font-style: italic;
+    text-decoration:underline wavy;
+}
